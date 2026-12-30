@@ -3,390 +3,361 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sana Shehabi | PhD Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary: #0d6e6e;
-            --primary-light: #0f8a8a;
-            --accent: #d4a03c;
-            --text: #2d3748;
-            --text-light: #64748b;
-            --bg: #fafaf9;
-            --white: #ffffff;
-        }
-
-        body {
-            font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            font-size: 17px;
-        }
-
-        /* Navigation */
-        nav {
-            background: var(--white);
-            border-bottom: 1px solid #e5e5e5;
-            padding: 1rem 2rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        nav ul {
-            max-width: 900px;
-            margin: 0 auto;
-            list-style: none;
-            display: flex;
-            gap: 2.5rem;
-            align-items: center;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text);
-            font-weight: 400;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-        }
-
-        nav a:hover {
-            color: var(--primary);
-        }
-
-        nav .home-icon {
-            color: var(--primary);
-            font-size: 1.2rem;
-        }
-
-        /* Main Content */
-        main {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-
-        /* Header Section */
-        .header {
-            margin-bottom: 3rem;
-            animation: fadeIn 0.6s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        h1 {
-            font-family: 'Source Serif 4', Georgia, serif;
-            font-size: 3rem;
-            font-weight: 400;
-            color: var(--text);
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.5px;
-        }
-
-        .subtitle {
-            font-size: 1.4rem;
-            color: var(--accent);
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-        }
-
-        .affiliation {
-            font-size: 1.1rem;
-            color: var(--primary);
-            margin-bottom: 2rem;
-        }
-
-        .affiliation a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .affiliation a:hover {
-            text-decoration: underline;
-        }
-
-        /* Bio */
-        .bio {
-            margin-bottom: 3rem;
-            animation: fadeIn 0.6s ease-out 0.1s backwards;
-        }
-
-        .bio p {
-            margin-bottom: 1rem;
-            color: var(--text);
-        }
-
-        .bio a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .bio a:hover {
-            text-decoration: underline;
-        }
-
-        /* Divider line */
-        .divider {
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent), transparent);
-            margin: 2rem 0;
-            border: none;
-            max-width: 100px;
-        }
-
-        /* Social Links */
-        .social-links {
-            display: flex;
-            gap: 1.25rem;
-            margin-bottom: 3.5rem;
-            animation: fadeIn 0.6s ease-out 0.2s backwards;
-        }
-
-        .social-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 42px;
-            height: 42px;
-            background: var(--white);
-            border: 1px solid #e5e5e5;
-            border-radius: 8px;
-            color: var(--text-light);
-            transition: all 0.2s;
-        }
-
-        .social-links a:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(13, 110, 110, 0.15);
-        }
-
-        .social-links svg {
-            width: 20px;
-            height: 20px;
-        }
-
-        /* Cards Grid */
-        .cards {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            animation: fadeIn 0.6s ease-out 0.3s backwards;
-        }
-
-        @media (max-width: 650px) {
-            .cards {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 2rem;
-            border: 1px solid #e5e5e5;
-            transition: box-shadow 0.2s;
-        }
-
-        .card:hover {
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-        }
-
-        .card h2 {
-            font-family: 'Source Serif 4', Georgia, serif;
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 1.25rem;
-            color: var(--text);
-        }
-
-        /* Interests */
-        .interests-list {
-            list-style: none;
-        }
-
-        .interests-list li {
-            padding: 0.4rem 0;
-            color: var(--text);
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .interests-list li::before {
-            content: '';
-            width: 6px;
-            height: 6px;
-            background: var(--accent);
-            border-radius: 50%;
-            flex-shrink: 0;
-        }
-
-        /* Education */
-        .education-item {
-            padding: 1rem 0;
-            border-bottom: 1px solid #f0f0f0;
-        }
-
-        .education-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .education-item:first-child {
-            padding-top: 0;
-        }
-
-        .degree {
-            font-weight: 600;
-            color: var(--text);
-            display: flex;
-            align-items: flex-start;
-            gap: 0.75rem;
-        }
-
-        .degree-icon {
-            color: var(--accent);
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .school {
-            color: var(--primary);
-            font-size: 0.95rem;
-            margin-left: 1.75rem;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: var(--text-light);
-            font-size: 0.85rem;
-        }
-
-        /* Responsive */
-        @media (max-width: 600px) {
-            h1 {
-                font-size: 2.25rem;
-            }
-
-            .subtitle {
-                font-size: 1.2rem;
-            }
-
-            main {
-                padding: 2.5rem 1.5rem;
-            }
-
-            nav ul {
-                gap: 1.5rem;
-            }
-        }
-    </style>
+    <title>Sana Shehabi | UC Santa Barbara</title>
+    <meta name="description" content="Sana Shehabi is a PhD student at UC Santa Barbara and NSF Graduate Research Fellow who studies eye movements and visual attention with eye tracking, psychophysics and AI models.">
+    <meta property="og:title" content="Sana Shehabi">
+    <meta property="og:description" content="I study why we look where we look, using eye tracking, psychophysics and AI models of human vision.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff'/%3E%3C/svg%3E">
+    <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="#" class="home-icon">⌂</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#publications">Publications</a></li>
-        </ul>
-    </nav>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <main>
-        <header class="header">
-            <h1>Sana Shehabi</h1>
-            <p class="subtitle">PhD Student</p>
-            <p class="affiliation">
-                <a href="https://www.ucsb.edu/" target="_blank">University of California, Santa Barbara</a>
-            </p>
-        </header>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="top">
+        <a class="name" href="#about">Sana Shehabi</a>
+        <nav aria-label="Main">
+            <a href="#about" aria-current="page">About</a>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#conferences">Conferences</a>
+            <a href="#awards">Awards</a>
+            <a href="#experience">Experience</a>
+        </nav>
+    </header>
 
-        <hr class="divider">
+    <main id="main" tabindex="-1">
 
-        <section class="bio">
-            <p>
-                I am a PhD student in <a href="https://www.psych.ucsb.edu/" target="_blank">Psychological and Brain Sciences</a> at UC Santa Barbara, working in the <a href="https://viu.psych.ucsb.edu/" target="_blank">Vision and Image Understanding Lab</a> under the mentorship of Dr. Miguel Eckstein.
-            </p>
-            <p>
-                My research focuses on understanding how the human visual system extracts meaning from complex, naturalistic scenes. I combine eye tracking methodologies with computational approaches to investigate the mechanisms underlying visual perception and scene understanding.
-            </p>
-        </section>
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="page active">
+            <div class="hero">
+                <div>
+                    <p class="opening">Most people never think about where they look... I think about it for a living.</p>
+                    <h1>Sana Shehabi</h1>
+                    <p class="role">PhD student in Psychological and Brain Sciences, UC Santa Barbara<br>NSF Graduate Research Fellow</p>
+                    <p class="actions">
+                        <a class="button" href="SanaShehabi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+                        <a href="mailto:sanashehabi@ucsb.edu">Email</a>
+                        <a href="https://www.linkedin.com/in/sanashehabi/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://scholar.google.com/citations?user=eGOrTI0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+                    </p>
+                </div>
+                <div class="portrait" id="portrait">
+                    <img src="headshot.jpg" width="840" height="840" alt="Sana Shehabi, smiling with arms crossed, in a black blazer">
+                    <!-- Eye movements over the headshot, in order. cx and cy place each dot; the viewBox matches the photo crop. -->
+                    <svg viewBox="120 130 840 840" aria-hidden="true">
+                        <path pathLength="1" style="--n:1" d="M497 404 L536 468"/>
+                        <path pathLength="1" style="--n:2" d="M536 468 L578 380"/>
+                        <path pathLength="1" style="--n:3" d="M578 380 L653 460"/>
+                        <circle style="--n:0" cx="497" cy="404" r="7.5"/>
+                        <circle style="--n:1" cx="536" cy="468" r="8.5"/>
+                        <circle style="--n:2" cx="578" cy="380" r="7.5"/>
+                        <circle style="--n:3" cx="653" cy="460" r="6.5"/>
+                    </svg>
+                </div>
+            </div>
 
-        <div class="social-links">
-            <a href="mailto:sanashehabi@ucsb.edu" title="Email" aria-label="Email">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-                </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/sanashehabi/" target="_blank" title="LinkedIn" aria-label="LinkedIn">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-            </a>
-        </div>
+            <div class="row">
+                <h2>Why do we look where we look?</h2>
+                <div class="text">
+                    <p class="lead">This is the main question behind my research. We move our eyes about three times every second. How do we choose where to move them next?</p>
+                    <p>I am a PhD student in Dr. Miguel Eckstein's <a href="https://viu.psych.ucsb.edu/" target="_blank" rel="noopener">Vision and Image Understanding Lab</a>. I use eye tracking to study where people look across a variety of tasks, then use computational models to understand why they look there.</p>
+                </div>
+            </div>
 
-        <div class="cards">
-            <div class="card">
+            <div class="row">
                 <h2>Interests</h2>
-                <ul class="interests-list">
-                    <li>Eye Movements</li>
-                    <li>Computational Vision</li>
-                    <li>Artificial Intelligence</li>
-                    <li>Scene Understanding</li>
+                <ul class="keywords">
+                    <li>Eye movements</li>
+                    <li>Visual attention</li>
+                    <li>Scene understanding</li>
+                    <li>Face perception</li>
+                    <li>Visual search</li>
                 </ul>
             </div>
 
-            <div class="card">
-                <h2>Education</h2>
-                <div class="education-item">
-                    <p class="degree">
-                        <span class="degree-icon">🎓</span>
-                        PhD in Psychological &amp; Brain Sciences
-                    </p>
-                    <p class="school">University of California, Santa Barbara</p>
-                </div>
-                <div class="education-item">
-                    <p class="degree">
-                        <span class="degree-icon">🎓</span>
-                        BS in Cognitive Science
-                    </p>
-                    <p class="school">University of California, Davis</p>
-                </div>
-                <div class="education-item">
-                    <p class="degree">
-                        <span class="degree-icon">🎓</span>
-                        BS in Applied Statistics
-                    </p>
-                    <p class="school">University of California, Davis</p>
-                </div>
+            <div class="row">
+                <h2>Methods</h2>
+                <ul class="keywords">
+                    <li>Eye tracking</li>
+                    <li>Psychophysics</li>
+                    <li>Vision-language models</li>
+                    <li>Reinforcement learning</li>
+                </ul>
             </div>
-        </div>
+        </section>
+
+        <!-- ========== RESEARCH ========== -->
+        <section id="research" class="page">
+            <div class="page-head">
+                <h1 tabindex="-1">Research</h1>
+            </div>
+
+            <!-- Section 1 -->
+            <section class="topic">
+                <h2>Scene understanding</h2>
+
+                <article class="project">
+                    <figure>
+                        <video id="scene-video" src="scene-fixations.mp4" poster="scene-fixations.jpg" width="1440" height="560" muted loop playsinline preload="metadata" aria-label="Animation of a house with a hole in its roof. On the left, a heatmap of human fixations settles on the hole. On the right, the model's fixations also reach the hole."></video>
+                        <figcaption>Fixations pooled from 50 people (left) and made by our model (right), which never saw any human eye-tracking data. <button type="button" id="video-toggle">Play</button></figcaption>
+                    </figure>
+                    <div class="project-text">
+                        <h3>Why we look where we look: emergent human-like fixations of a foveated visual language model</h3>
+                        <div>
+                            <p>When people freely view a scene, their eyes are drawn to the same kinds of things: other people, the objects they are handling, text, and whatever else gives the scene its meaning. We trained a model with human-like foveated vision only to understand scenes, and the same patterns emerged on their own.</p>
+                            <p class="note">With Shravan Murlidaran, Ziqi Wen and Miguel Eckstein<br>Under review at Nature Human Behaviour</p>
+                            <p><a href="https://arxiv.org/abs/2605.17823" target="_blank" rel="noopener">Read the preprint</a></p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-text">
+                        <h3>Covert and overt attention, from simple stimuli to natural scenes</h3>
+                        <div>
+                            <p>We can attend to something by looking straight at it (overt attention) or while keeping our eyes elsewhere (covert attention). I cue people to one side of the screen and compare how much each kind of attention helps with a simple judgment, the tilt of a striped patch, and with describing what is happening in a natural scene.</p>
+                            <p class="note">With Srijita Karmakar and Miguel Eckstein</p>
+                            <p><a href="https://www.visionsciences.org/presentation/?id=4222" target="_blank" rel="noopener">Read the VSS 2026 abstract</a></p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="topic">
+                <h2>Face perception</h2>
+                <article class="project">
+                    <div class="project-text">
+                        <h3>Optimal eye movements for faces</h3>
+                        <div>
+                            <p>Where is the best place to look on a face? Does the answer change with what we are trying to learn from it, and do people look where it would help them most?</p>
+                            <p class="note">With Srijita Karmakar, Puneeth Chakravarthula and Miguel Eckstein<br>In progress</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Section 3: add the preprint link here when it is out -->
+            <section class="topic">
+                <h2>Language-guided covert attention</h2>
+                <article class="project">
+                    <div class="project-text">
+                        <h3>How words direct attention</h3>
+                        <div>
+                            <p>A few words can change what we notice, even when our eyes stay still. We study how language guides covert attention in people and in vision-language models.</p>
+                            <p class="note">With Jonathan Skaza, Parsa Madinei and Miguel Eckstein<br>In progress</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </section>
+
+        <!-- ========== PUBLICATIONS ========== -->
+        <section id="publications" class="page">
+            <div class="page-head">
+                <h1 tabindex="-1">Publications</h1>
+                <p>Also listed on <a href="https://scholar.google.com/citations?user=eGOrTI0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+            </div>
+
+            <div class="row">
+                <h2>Preprint</h2>
+                <ul class="list">
+                    <li>
+                        <h3><a href="https://arxiv.org/abs/2605.17823" target="_blank" rel="noopener">Why we look where we look: Emergent human-like fixations of a foveated visual language model maximizing scene understanding</a></h3>
+                        <p>Murlidaran, S., Wen, Z., <b>Shehabi, S.</b>, &amp; Eckstein, M. P.</p>
+                        <p class="venue">arXiv:2605.17823, 2026. Under review at Nature Human Behaviour</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Peer-reviewed</h2>
+                <ul class="list">
+                    <li>
+                        <h3><a href="https://doi.org/10.1523/ENEURO.0381-24.2025" target="_blank" rel="noopener">Individual differences in cognition and perception predict neural processing of speech in noise for audiometrically normal listeners</a></h3>
+                        <p><b>Shehabi, S.</b>, Comstock, D. C., Mankel, K., Bormann, B., Das, S., Brodie, H., Sagiv, D., &amp; Miller, L. M.</p>
+                        <p class="venue">eNeuro, 12(4), 2025</p>
+                    </li>
+                    <li>
+                        <h3><a href="https://doi.org/10.1038/s41597-025-04825-z" target="_blank" rel="noopener">A database of upper limb surface electromyogram signals from demographically diverse individuals</a></h3>
+                        <p>Gowda, H. T., Kaul, N., Carrasco, C., Battraw, M. A., Amer, S., Kotwal, S., Lam, S., McNaughton, Z., Rahimi, F., <b>Shehabi, S.</b>, Schofield, J. S., &amp; Miller, L. M.</p>
+                        <p class="venue">Scientific Data, 12, 517, 2025</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== CONFERENCES ========== -->
+        <section id="conferences" class="page">
+            <div class="page-head">
+                <h1 tabindex="-1">Conferences</h1>
+            </div>
+
+            <div class="row">
+                <h2>Talks</h2>
+                <ul class="list">
+                    <li>
+                        <h3>Individual differences in cognition and perception predict neural processing of speech in noise for audiometrically normal listeners</h3>
+                        <p><b>Shehabi, S.</b>, Bormann, B., Das, S., Mankel, K., Comstock, D., &amp; Miller, L. M.</p>
+                        <p class="venue">UC Davis Undergraduate Research, Scholarship, and Creative Activities Conference, April 2025</p>
+                    </li>
+                    <li>
+                        <h3>Audiovisual spoken word processing in cochlear implant-using children: An ERP study</h3>
+                        <p><b>Shehabi, S.</b>, Pierotti, E., Corina, S. C., &amp; Corina, D. P.</p>
+                        <p class="venue">UC Davis Language Symposium, May 2024</p>
+                    </li>
+                    <li>
+                        <h3>The impact of audiovisual cues on speech recognition: An ERP study</h3>
+                        <p><b>Shehabi, S.</b>, Murphy, P. S., Pierotti, E., Corina, S. C., &amp; Corina, D. P.</p>
+                        <p class="venue">UC Davis Language Symposium, May 2023</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Posters</h2>
+                <ul class="list">
+                    <li>
+                        <h3><a href="https://www.visionsciences.org/presentation/?id=4222" target="_blank" rel="noopener">Covert vs. overt spatial attention effects on scene comprehension</a></h3>
+                        <p><b>Shehabi, S.</b>, Karmakar, S., &amp; Eckstein, M. P.</p>
+                        <p class="venue">Vision Sciences Society Annual Meeting, St. Pete Beach, FL, May 2026</p>
+                    </li>
+                    <li>
+                        <h3>A task-optimized vision-language neural network produces human-like linguistic cueing despite lacking built-in attention mechanisms</h3>
+                        <p>Skaza, J., <b>Shehabi, S.</b>, &amp; Eckstein, M. P.</p>
+                        <p class="venue">Vision Sciences Society Annual Meeting, St. Pete Beach, FL, May 2026</p>
+                    </li>
+                    <li>
+                        <h3>Feature-based language guidance facilitates visual search in humans and foveated vision-language transformer models</h3>
+                        <p>Madinei, P., <b>Shehabi, S.</b>, &amp; Eckstein, M. P.</p>
+                        <p class="venue">Vision Sciences Society Annual Meeting, St. Pete Beach, FL, May 2026</p>
+                    </li>
+                    <li>
+                        <h3>Auditory fitness-for-duty: A rapid neurobehavioral listening assessment for austere and clinical environments</h3>
+                        <p>Miller, L. M., Comstock, D. C., Bormann, B., <b>Shehabi, S.</b>, Das, S., Sagiv, D., Brodie, H., &amp; Mankel, K.</p>
+                        <p class="venue">Military Health System Research Symposium, Kissimmee, FL, August 2025</p>
+                    </li>
+                    <li>
+                        <h3>Individual differences in cognition predict speech perception in noise performance in military veterans</h3>
+                        <p><b>Shehabi, S.</b>, Bormann, B., Das, S., Mankel, K., Comstock, D., &amp; Miller, L. M.</p>
+                        <p class="venue">UC Davis Center for Mind and Brain Poster Day, May 2025</p>
+                    </li>
+                    <li>
+                        <h3>Microsaccade dynamics and the effects of covert attention at the parafovea</h3>
+                        <p>Abrera, L. A., Holcomb, L. A., <b>Shehabi, S.</b>, Lim, G., &amp; Mangun, G. R.</p>
+                        <p class="venue">UC Davis Undergraduate Research, Scholarship, and Creative Activities Conference, April 2025</p>
+                    </li>
+                    <li>
+                        <h3>Exploration of the effectiveness of using drawing to learn neuron anatomy</h3>
+                        <p>Vargas, A., <b>Shehabi, S.</b>, &amp; Bormann, B.</p>
+                        <p class="venue">Scholarship of Teaching and Learning Conference, Davis, CA, December 2024</p>
+                    </li>
+                    <li>
+                        <h3>Predicting neural responses to speech-in-noise through multiple regression modeling of cognitive performance</h3>
+                        <p><b>Shehabi, S.</b>, Bormann, B., Das, S., Mankel, K., Comstock, D., &amp; Miller, L. M.</p>
+                        <p class="venue">UC Davis Center for Mind and Brain Poster Day, May 2024</p>
+                    </li>
+                    <li>
+                        <h3>An ERP study investigating the influence of audiovisual cues on speech recognition</h3>
+                        <p><b>Shehabi, S.</b>, Murphy, P. S., Pierotti, E., &amp; Corina, D. P.</p>
+                        <p class="venue">Stanford Research Conference, Palo Alto, CA, April 2023</p>
+                    </li>
+                    <li>
+                        <h3>Effects of phonological priming on audiovisual speech recognition</h3>
+                        <p><b>Shehabi, S.</b>, Laurie, N., Pierotti, E., &amp; Corina, D. P.</p>
+                        <p class="venue">UC Davis Psychology Spring Conference, May 2022</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== AWARDS ========== -->
+        <section id="awards" class="page">
+            <div class="page-head">
+                <h1 tabindex="-1">Awards</h1>
+            </div>
+
+            <div class="row">
+                <h2>Fellowship</h2>
+                <ul class="dated big">
+                    <li><span>2026</span><div><h3>NSF Graduate Research Fellowship</h3><p>National Science Foundation</p></div></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Research awards</h2>
+                <ul class="dated">
+                    <li><span>2025</span><div><h3>Chancellor's Award for Excellence in Undergraduate Research</h3><p>UC Davis</p></div></li>
+                    <li><span>2025</span><div><h3>Robert J. Glushko Prize for Excellence in Cognitive Science</h3><p>UC Davis</p></div></li>
+                    <li><span>2025</span><div><h3>Hanson Family Undergraduate Research Publication Award</h3><p>UC Davis</p></div></li>
+                    <li><span>2024, 2025</span><div><h3>Robert and Kathleen Grey Undergraduate Research Award</h3><p>UC Davis</p></div></li>
+                    <li><span>2024, 2025</span><div><h3>First Place Poster Presentation</h3><p>UC Davis Psychology Spring Conference</p></div></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Academic honors</h2>
+                <ul class="dated">
+                    <li><span>2025</span><div><h3>Phi Beta Kappa</h3></div></li>
+                    <li><span>2025</span><div><h3>Highest Honors</h3><p>UC Davis</p></div></li>
+                    <li><span>2025</span><div><h3>Department Citation for Cognitive Science</h3><p>UC Davis</p></div></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <section id="experience" class="page">
+            <div class="page-head">
+                <h1 tabindex="-1">Experience</h1>
+                <p>The full version is in <a href="SanaShehabi_CV.pdf" target="_blank" rel="noopener">my CV</a>.</p>
+            </div>
+
+            <div class="row">
+                <h2>Education</h2>
+                <ul class="dated">
+                    <li><span>2025 to now</span><div><h3>PhD, Psychological and Brain Sciences</h3><p>UC Santa Barbara, advised by Dr. Miguel Eckstein</p></div></li>
+                    <li><span>2021 to 2025</span><div><h3>BS, Cognitive Science and Applied Statistics</h3><p>UC Davis, Highest Honors</p></div></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Research</h2>
+                <ul class="dated">
+                    <li><span>2025 to now</span><div><h3>Graduate Student Researcher</h3><p>Vision and Image Understanding Lab, UC Santa Barbara</p><p>Run experiments on covert and overt attention, and train multimodal neural networks on language-cued attention.</p></div></li>
+                    <li><span>2023 to 2025</span><div><h3>Undergraduate Research Assistant</h3><p>Speech Neuroengineering and Cybernetics Lab, UC Davis, with Dr. Lee M. Miller</p><p>Led a study of cognition and speech-in-noise processing from literature review to publication in eNeuro.</p></div></li>
+                    <li><span>2024 to 2025</span><div><h3>Undergraduate Research Assistant</h3><p>Neural Mechanisms of Attention Lab, UC Davis, with Dr. George R. Mangun</p><p>Built an EEG preprocessing pipeline in MATLAB and contributed to analyses of covert attention and microsaccades.</p></div></li>
+                    <li><span>2021 to 2024</span><div><h3>Undergraduate Research Assistant</h3><p>Cognitive Neurolinguistics Lab, UC Davis, with Dr. David Corina</p><p>Designed audiovisual speech stimuli and analyzed EEG data from children with cochlear implants.</p></div></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Industry</h2>
+                <ul class="dated">
+                    <li><span>2023 to 2024</span><div><h3>Senior Research Grant Strategist</h3><p>Synaptrix Labs, New York</p><p>Researched and prepared more than 10 grant applications, which brought in over $20,000 in funding.</p></div></li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h2>Teaching and mentoring</h2>
+                <ul class="dated">
+                    <li><span>2025 to now</span><div><h3>Graduate Teaching Assistant</h3><p>UC Santa Barbara, including Lab in Perception (PSY 129L)</p></div></li>
+                    <li><span>2022 to 2023</span><div><h3>Student Mentor</h3><p>Global Ambassador Mentorship Program, UC Davis Global Affairs</p><p>Led orientation sessions and gave one-on-one support to international students.</p></div></li>
+                </ul>
+            </div>
+        </section>
     </main>
 
+    <!-- ========== FOOTER ========== -->
     <footer>
-        © 2026 Sana Shehabi
+        <p><a href="mailto:sanashehabi@ucsb.edu">sanashehabi@ucsb.edu</a></p>
+        <p><a href="https://www.linkedin.com/in/sanashehabi/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://scholar.google.com/citations?user=eGOrTI0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+        <p class="copy">© 2026 Sana Shehabi</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
